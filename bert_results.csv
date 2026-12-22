@@ -1,0 +1,2 @@
+Model,Val_Accuracy,Val_Macro_F1,Test_Accuracy,Test_Macro_F1
+"DistilBERT (fine-tuned, weighted loss)",0.8002,0.7633,0.802,0.7685
